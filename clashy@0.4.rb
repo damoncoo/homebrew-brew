@@ -1,11 +1,11 @@
 class ClashyAT04 < Formula
   desc "Clash for Mac"
   homepage "https://github.com/damoncoo/clash"
-  url "https://github.com/damoncoo/clash/releases/download/v0.4.2/mihomo-darwin-arm64.gz"
+  url "https://github.com/MetaCubeX/mihomo/releases/download/Prerelease-Alpha/mihomo-darwin-arm64-alpha-6414c56.gz"
   version "0.4"
-  
+
   def install
-    bin.install "mihomo-darwin-arm64" => "clashy"
+    bin.install "mihomo-darwin-arm64-alpha-6414c56" => "clashy"
   end
 
   service do
@@ -19,4 +19,4 @@ class ClashyAT04 < Formula
     system "#{bin}/clash"
   end
 end
-  
+
