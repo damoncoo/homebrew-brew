@@ -5,7 +5,7 @@ class ClashyAT04 < Formula
   version "0.4"
 
   def install
-    bin.install "mihomo-darwin-arm64-alpha-6414c56" => "clashy"
+    bin.install "mihomo-darwin-arm64-go124-v1.19.29" => "clashy"
   end
 
   service do
