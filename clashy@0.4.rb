@@ -1,7 +1,7 @@
 class ClashyAT04 < Formula
   desc "Clash for Mac"
-  homepage "https://github.com/damoncoo/clash"
-  url "https://github.com/MetaCubeX/mihomo/releases/download/Prerelease-Alpha/mihomo-darwin-arm64-alpha-6414c56.gz"
+  homepage "https://github.com/MetaCubeX/mihomo"
+  url "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.29/mihomo-darwin-arm64-go124-v1.19.29.gz"
   version "0.4"
 
   def install
